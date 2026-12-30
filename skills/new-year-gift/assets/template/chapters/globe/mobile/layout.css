@@ -1,0 +1,33 @@
+.scene { max-width: 27rem; gap: .45rem; padding: clamp(1rem,5svh,3.3rem) 0 max(.85rem, env(safe-area-inset-bottom)); }
+.exhibit { max-width: min(100%, 24rem); }
+.masthead { max-width: 27rem; }
+body[data-travelling] .intro { opacity: 0; }
+body[data-travelling] .exhibit { translate: 0 -3.2rem; }
+@media (max-width: 360px) {
+  .scene { width: calc(100% - 1.25rem); }
+}
+@media (max-height: 710px) {
+  .scene { padding-top: 1.1rem; }
+  .exhibit { max-width: min(100%, 47svh); }
+  .memory-dialog { max-height: 56dvh; }
+}
+
+
+dialog.memory-dialog{width:min(91vw,27rem);inset:47% auto auto 50%;margin:0;transform:translate(-50%,-50%);max-height:78dvh;overflow:auto}
+dialog.memory-dialog::backdrop{background:#27162d52}
+.memory-photo.portrait{width:min(100%,26dvh);margin:auto}
+
+
+.memory-dialog .memory-photo.portrait.stacked { width:min(100%,36dvh) }
+.memory-dialog .album-strip { margin-block:7% 9% }
+.ticket-accept { font-size:13px }
+.ticket-fields dt { font-size:10px }
+.ticket-fields dd { font-size:13px }
+.ticket-destination h2 { white-space:normal;overflow-wrap:anywhere;text-wrap:balance }
+@media(max-width:355px){.ticket-fields dd{font-size:12px}.ticket-accept{font-size:12px}}
+
+
+@media(max-height:620px){dialog.memory-dialog{max-height:82dvh}}
+
+@media(max-width:375px){.ticket-fields{grid-template-columns:1.42fr 1fr .59fr .8fr;gap:.28rem}.ticket-fields dd{font-size:12px}}
+.orbit { left:-2%;width:104% }

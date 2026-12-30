@@ -1,0 +1,7 @@
+:root { --paper-width: 770px; --paper-top: clamp(7.2rem,20svh,11rem); }
+
+@media (min-width:850px) {
+  .letter .paragraphs {
+    font-size:clamp(1rem,2.15svh,1.6rem);font-weight:500;line-height:1.65;color:#492d27
+  }
+}

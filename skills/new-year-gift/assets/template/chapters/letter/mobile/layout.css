@@ -1,0 +1,5 @@
+:root { --paper-width: 530px; --paper-top: clamp(7.6rem,19svh,10rem); --paper-margin: 1.15rem; }
+
+
+.paragraphs { font-size:16px;line-height:1.65 }
+.letter-page { padding-inline:.15rem }

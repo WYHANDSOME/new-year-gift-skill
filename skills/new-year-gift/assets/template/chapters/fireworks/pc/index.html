@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18162d">
+  <title>许愿烟火 · Gift Moment</title>
+  <link rel="stylesheet" href="../ritual.css?v=fix5">
+  <link rel="stylesheet" href="layout.css?v=fix5">
+  <link rel="preload" as="image" href="../assets/starlight.webp">
+  <script src="../../../bridge.js?v=fix5" data-chapter="fireworks"></script>
+  <script defer src="../component/sky.js?v=fix5"></script>
+  <script defer src="../ritual.js?v=fix5"></script>
+  <link rel="stylesheet" href="../../../chapter.css?v=fix5">
+</head>
+<body>
+  <header class="masthead">
+    <span class="brand"><span aria-hidden="true">✷</span> gift moment.</span>
+  </header>
+  <main class="ritual" id="ritual" data-state="write" aria-label="许愿烟火仪式">
+    <canvas class="sky" id="landscape" aria-hidden="true"></canvas>
+    <canvas class="sky" id="glass-stain" aria-hidden="true"></canvas>
+    <canvas class="sky" id="pigment" aria-hidden="true"></canvas>
+    <canvas class="sky" id="wet-glass" aria-hidden="true"></canvas>
+    <canvas class="sky" id="sparks" aria-hidden="true"></canvas>
+    <span class="table-shadow" aria-hidden="true"></span>
+    <section class="writing" id="writing" aria-labelledby="wish-title">
+      <p class="chapter"><span aria-hidden="true">✦</span> 许愿烟火</p>
+      <h1 id="wish-title">写下你的愿望吧！</h1>
+      <form class="wish-note" id="wish-form">
+        <label for="wish">留一个愿望给今晚的天空。</label>
+        <textarea id="wish" rows="3" maxlength="100" required placeholder="我希望……"></textarea>
+        <button class="ink-button" type="submit">装进烟花里 <span aria-hidden="true">↗</span></button>
+      </form>
+    </section>
+    <div class="dock" id="dock" aria-hidden="true">
+      <div class="vessel" id="vessel">
+        <span class="socket" id="socket"></span>
+        <img src="../assets/wish-tube.webp" alt="" draggable="false">
+        <div class="stripe-tag" aria-hidden="true">✦</div>
+        <div class="cap"></div>
+        <span class="fuse-root" id="fuse-root"></span>
+        <span class="fuse-tip" id="fuse-tip"></span>
+      </div>
+    </div>
+    <button class="match" id="match" type="button" aria-label="点燃火柴，拖动火柴头碰触引线。也可按两次 Enter。" hidden>
+      <span class="match-glyph" aria-hidden="true"><span class="match-wood"></span><span class="match-head" id="match-head"></span><span class="match-flame"></span></span>
+    </button>
+    <p class="prompt" id="prompt" aria-live="polite" hidden></p>
+    <p class="prompt-hint" id="prompt-hint" hidden>按住火柴，把亮起的火柴头拖到引线。</p>
+    <section class="blessing" id="blessing" aria-labelledby="blessing-title" hidden>
+      <h2 id="blessing-title"></h2>
+      <p></p>
+    </section>
+    <section class="gift-note" id="gift-note" aria-labelledby="gift-title" hidden>
+      <span class="note-seal" aria-hidden="true">✷</span>
+      <h2 id="gift-title">这里还有一份礼物送给你，<br>需要你亲手包装一下。</h2>
+      <button class="ink-button" id="continue" type="button">画爱心封装礼物 <span aria-hidden="true">↗</span></button>
+      <button class="replay" id="replay" type="button">再许一次</button>
+      <p class="handoff" id="handoff" role="status" hidden>礼物已准备好。</p>
+    </section>
+    <p class="sr-only" id="announce" role="status"></p>
+  </main>
+</body>
+</html>

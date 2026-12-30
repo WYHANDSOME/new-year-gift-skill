@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#dbe8fb">
+  <title>今日好运 · Gift Moment PC</title>
+  <link rel="stylesheet" href="../scratch.css?v=fix5">
+  <link rel="stylesheet" href="layout.css?v=fix5">
+  <script src="../../../bridge.js?v=fix5" data-chapter="scratch"></script>
+  <script defer src="../component/print.js?v=fix5"></script>
+  <script defer src="../scratch.js?v=fix5"></script>
+  <link rel="stylesheet" href="../../../chapter.css?v=fix5">
+</head>
+<body>
+  <div class="paper-stars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <header class="masthead">
+    <span class="brand"><span aria-hidden="true">✷</span> gift moment.</span>
+  </header>
+  <main class="scene">
+    <div class="ticket-wrap">
+      <article class="ticket" aria-labelledby="ticket-title">
+        <header class="ticket-head">
+          <span class="ink-spark spark-left" aria-hidden="true">✦</span><span class="ink-spark spark-right" aria-hidden="true">✧</span>
+          <h1 id="ticket-title" aria-label="今日好运"><span data-ink="今日">今日</span><span data-ink="好运">好运</span></h1>
+          <p class="ticket-name">新年幸运卡</p>
+        </header>
+        <p class="mission"><span aria-hidden="true">✦</span> 刮开六格，找齐三颗爱心 <span aria-hidden="true">✦</span></p>
+        <div class="board" id="scratch-board" role="group" aria-label="六格刮刮乐"></div>
+        <footer class="ticket-stub" id="completion">
+          <div class="result-copy">
+            <p class="result-title" id="result-title">每一格都有小惊喜</p>
+            <p class="result-note" id="result-note">轻轻划过银箔就能开始。</p>
+          </div>
+          <div class="status-end">
+            <div class="ticket-meter">
+              <div class="heart-counter" aria-label="已找到 0 颗爱心">
+                <span aria-hidden="true">♥</span><span aria-hidden="true">♥</span><span aria-hidden="true">♥</span>
+              </div>
+              <output id="progress" aria-label="刮开进度">0 / 6</output>
+            </div>
+            <button type="button" class="replay" id="replay" hidden>去许个愿望 <span aria-hidden="true">↗</span></button>
+          </div>
+        </footer>
+      </article>
+    </div>
+    <p class="sr-only" id="announce" role="status" aria-live="polite"></p>
+  </main>
+  <dialog class="reward-dialog" id="reward-dialog" aria-labelledby="reward-title" aria-describedby="reward-message">
+    <article class="reward-card">
+      <span class="reward-heart" aria-hidden="true">♥</span>
+      <p class="reward-kicker">送礼人留给你的奖励</p>
+      <h2 id="reward-title"></h2>
+      <p id="reward-message"></p>
+      <button class="reward-close" id="reward-close" type="button" autofocus>收下奖励 <span aria-hidden="true">✦</span></button>
+    </article>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#79172e">
+  <title>A little gift for you · Gift Moment (Mobile)</title>
+  <link rel="stylesheet" href="../styles.css?v=ready27">
+  <link rel="stylesheet" href="layout.css?v=celebration">
+  <script src="../../../bridge.js?v=celebration" data-chapter="opening"></script>
+  <script defer src="../../../anniversary.js?v=ready27"></script><script defer src="../demo.js?v=ready27"></script>
+  <link rel="stylesheet" href="../../../chapter.css?v=celebration">
+</head>
+<body data-edition="mobile" data-scene="opening">
+  <header class="masthead">
+    <span class="brand"><span class="brand-mark" aria-hidden="true">✳</span> gift moment<span>.</span></span>
+    <span class="opening-chapter mono">SIDE A <span aria-hidden="true">/</span> THE OVERTURE</span>
+    <nav class="invite-tools" aria-label="Demo controls" hidden>
+      <button class="utility" id="replay" type="button">↺ <span>Replay</span></button>
+      <button class="utility" id="sound" type="button" aria-label="Pause music">
+        <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="sound-label">Sound on</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="opening" id="opening" aria-labelledby="opening-title">
+      <div class="opening-layout">
+        <div class="opening-copy">
+          <p class="opening-address mono">TO <span data-name></span>, WITH LOVE</p>
+          <h1 id="opening-title">A little gift<br><em>for you.</em></h1>
+          <p class="opening-instruction"><span aria-hidden="true">↳</span> Press the record to begin</p>
+        </div>
+        <div class="rig">
+          <div class="cord" aria-hidden="true"><i></i></div>
+          <div class="device">
+            <div class="device-id mono" aria-hidden="true"><span><b>◈</b> MOMENT / 01</span><span class="power-led"></span></div>
+            <div class="bezel">
+              <div class="lcd" id="player-screen">
+                <span class="lcd-paper" aria-hidden="true"></span>
+                <div class="lcd-top mono"><span>FM<span class="lcd-colon">:</span> BIRTHDAY</span><span class="lcd-battery" aria-hidden="true"></span></div>
+                <div class="lcd-center">
+                  <span class="pixel-heart" aria-hidden="true"></span>
+                  <div><span class="lcd-small mono" id="lcd-state">STANDBY</span><strong id="lcd-title">For <span data-name></span></strong></div>
+                </div>
+                <div class="lcd-bottom mono">
+                  <span class="lcd-cue">▶ &nbsp; READY TO PLAY</span>
+                  <div class="lcd-ticker" aria-hidden="true"><span></span><span></span></div>
+                  <span class="lcd-track">A1</span>
+                </div>
+              </div>
+            </div>
+            <div class="record-deck">
+              <span class="deck-ticks" aria-hidden="true"></span>
+              <button type="button" class="record" id="start" aria-label="Play New Year music and open the invitation">
+                <span class="grooves" aria-hidden="true"><span class="record-label"><span>SIDE A</span><i></i><span>45 RPM</span></span></span>
+              </button>
+            </div>
+            <div class="device-foot mono" aria-hidden="true"><span>POCKET HI-FI</span><span class="speaker"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="invitation" id="invitation" aria-labelledby="invite-title" hidden>
+      <article class="paper-card">
+        <div class="confetti" aria-hidden="true"></div>
+        <div class="paper-contents">
+          <header class="card-address mono"><span>✴ &nbsp; THE BIRTHDAY EDITION</span><span>FOR <b data-name></b></span></header>
+          <div class="card-title">
+            <h1 id="invite-title" tabindex="-1" aria-label="Happy Birthday">
+              <span class="cutout-word" aria-hidden="true"><span>H</span><span>A</span><span>P</span><span>P</span><span>Y</span></span>
+              <em aria-hidden="true">Birthday<span>!</span></em>
+            </h1>
+          </div>
+          <div class="collage">
+            <span class="check-paper" aria-hidden="true"></span>
+            <span class="sketch sketch-left" aria-hidden="true">✧</span>
+            <span class="sketch sketch-dots" aria-hidden="true">✦</span>
+            <figure class="polaroid">
+              <div class="photo-frame"><img id="photo" alt=""></div>
+              <figcaption class="mono">KEEP THIS MOMENT</figcaption>
+              <button type="button" id="change-photo" class="photo-button" aria-label="Replace the birthday photo" title="Replace photo"><span aria-hidden="true">↥</span></button>
+            </figure>
+            <img class="cake-sticker" src="../assets/cake-sticker.webp" alt="" aria-hidden="true">
+            <span class="star-sticker" aria-hidden="true"><span>✦</span></span>
+            <div class="age-stamp" hidden><span class="age-shadow"></span><span id="age"></span></div>
+            <span class="impact-marks" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="card-action">
+            <p>Here’s to you, <span data-name></span>.<br>Make a wish. Today is yours.</p>
+            <button type="button" class="gift-button" id="open-gift">Open your gift <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </article>
+      <input type="file" id="photo-input" accept="image/*" hidden>
+    </section>
+  </main>
+
+  <dialog id="gift-note" class="gift-note" aria-labelledby="note-title">
+    <form method="dialog"><button class="note-close" aria-label="Close note" autofocus>×</button></form>
+    <span class="note-star" aria-hidden="true">✷</span>
+    <h2 id="note-title">Dear <span data-name></span>,</h2>
+    <p>May this year bring you more of the little things you love.</p>
+    <p class="note-sign">Happy New Year ♡</p>
+  </dialog>
+
+  <p class="sr-only" id="status" role="status"></p>
+</body>
+</html>

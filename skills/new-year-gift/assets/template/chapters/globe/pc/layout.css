@@ -1,0 +1,71 @@
+.scene { width: min(calc(100% - 2rem), 34rem); gap: .7rem; padding: 1.6rem 0 1rem; }
+@media (min-width: 850px) {
+  .masthead { min-height: 4.05rem; width: min(calc(100% - 5rem), 88rem); }
+  .wordmark { font-size: 1.5rem; }
+  .scene {
+    width: min(calc(100% - 6rem), 73rem); min-height: calc(100svh - 4.05rem);
+    grid-template-columns: minmax(23rem, 1.3fr) minmax(18rem, .85fr);
+    justify-items: stretch; align-items: center; column-gap: clamp(1.7rem, 5vw, 5rem);
+    padding: 1rem 0 2rem;
+  }
+  .intro { grid-area: 1 / 2; text-align: left; }
+  .intro h1 { font-size: clamp(3.3rem, 5.4vw, 5rem); }
+  .lede { font-size: .87rem; }
+  .exhibit { grid-area: 1 / 1; justify-self: center; width: min(100%, 40rem, 76svh); }
+  .memory-dialog {
+    inset: 0 max(2rem, calc((100vw - 68rem) / 2)) 0 auto; margin: auto 0;
+    width: min(35vw, 27rem); max-height: min(90dvh, 38rem);
+  }
+  .memory-card { padding: 1.05rem; }
+  .memory-photo img { height: auto; aspect-ratio: 1.67; }
+  .memory-copy { padding: .75rem .32rem .1rem; }
+  .memory-copy p { font-size: .9rem; }
+  body[data-travelling] .intro { opacity: 0; }
+}
+@media (max-width: 849px) {
+  body[data-travelling] .intro { opacity: 0; }
+  body[data-travelling] .exhibit { translate: 0 -3rem; max-width: min(100%, 55svh); }
+}
+
+@media (min-width:850px) {
+  .scene { width:96vw;grid-template-columns:59% 1fr;gap:0;padding:0 }
+  .exhibit { width:min(100%,86svh,calc(100svh - 7.6rem)) }
+  .memory-dialog { inset:0 5vw 0 auto;width:37vw;max-height:88dvh;overflow:auto }
+  .memory-card { padding:clamp(.85rem,1.25vw,2rem) }
+  .memory-dialog .memory-photo #memory-image { max-height:48dvh }
+  .memory-dialog .memory-photo #memory-image[style*="cover"] { height:45dvh }
+  .memory-heading h2 { font-size:clamp(1.85rem,2.45vw,3.5rem) }
+  .memory-copy p,.note-paper p,.note-paper input { color:#502e38;font-size:clamp(1rem,1.3vw,1.9rem);font-weight:500 }
+  .memory-copy h3,.memory-next,.memory-heading time,.memory-photo figcaption { font-size:clamp(.92rem,1.08vw,1.5rem) }
+  .travel-note { width:min(75vw,max(52vw,40rem));max-height:86dvh;overflow:auto }
+  .note-paper { padding:3vw }
+  .note-paper h2 { font-size:clamp(1.35rem,1.9vw,2.7rem) }
+  .note-distance strong { font-size:clamp(3.6rem,5.4vw,8rem) }
+  .ticket-dialog { width:min(85vw,max(57vw,42rem)) }
+  .ticket-destination h2 { font-size:clamp(3rem,4vw,6rem) }
+  .ticket-destination p,.ticket-fields dd { font-size:clamp(1rem,1.25vw,1.8rem) }
+}
+
+/* Keep the ticket and detachable stub at the same height across desktop sizes. */
+@media (min-width:850px) and (min-height:540px) {
+  .ticket-dialog { width:min(80vw,max(55vw,41rem),135svh);--band-height:clamp(2.75rem,3.3vw,5rem) }
+  .ticket-main { display:flex;flex-direction:column;min-height:min(24vw,59svh) }
+  .ticket-content { flex:1;display:flex;flex-direction:column;align-items:stretch;padding:1.2vw 1.8vw }
+  .ticket-destination { flex:1;margin:1vw 0 }
+  .ticket-destination h2 { white-space:normal;overflow-wrap:anywhere;text-wrap:balance }
+  .ticket-accept { align-self:flex-start;font-size:clamp(.94rem,1.16vw,1.6rem);padding:.66em 1.15em }
+  .ticket-fields dt,.stub-code span,.ticket-brand { font-size:clamp(.65rem,.83vw,1.1rem) }
+  .ticket-band-title,.stub-code b { font-size:clamp(1rem,1.25vw,1.9rem) }
+  .stub-content { padding:1.2vw;gap:1vw }
+  .stub-barcode { height:clamp(3rem,4vw,6rem) }
+}
+
+
+@media (min-width:850px) {
+  .memory-dialog { max-height:93dvh }
+  .memory-dialog .stacked { width:min(100%,53dvh);margin:auto }
+  .memory-dialog .album-strip { margin-block:7% 8% }
+  .memory-dialog .memory-photo #memory-image { max-height:43dvh }
+  .memory-dialog .memory-copy { padding-top:.35rem }
+  .memory-copy h3:empty,.memory-copy p:empty,.memory-photo figcaption:empty { display:none }
+}

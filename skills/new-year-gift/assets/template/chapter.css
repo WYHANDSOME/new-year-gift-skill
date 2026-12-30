@@ -1,0 +1,90 @@
+/* Chapter styles stay isolated in their own document. These rules only remove local demo navigation. */
+:is(.edition,.edition-link,#sound,#replay):not(#completion #replay) { display:none !important; }
+.journey-gold.capsule {
+  border:0; background:var(--globe-skin) no-repeat center / 100% 100%;
+  box-shadow:0 0 16px #ffe6a789,0 5px 9px #36243b55;
+}
+.journey-gold.capsule :is(span),.journey-gold.capsule::before,.journey-gold.capsule::after { display:none; }
+.gold-notice {
+  position:fixed; width:min(calc(100% - 2.5rem),23rem); padding:1.9rem 1.3rem 1.55rem;
+  border:1px solid #a85877; border-radius:.55rem; color:#562744;
+  background: url("chapters/scratch/assets/paper.png"),
+    linear-gradient(90deg,transparent 5%,#fff1dbda 18% 82%,transparent 95%),
+    repeating-linear-gradient(125deg,#efb1bc 0 9px,#fadaaf 9px 18px,#edc5dc 18px 27px);
+  box-shadow:0 14px 55px #4c274d83,inset 0 0 0 4px #ffe7d3,inset 0 0 0 5px #bc7794;
+}
+.gold-notice::before,.gold-notice::after {
+  content:""; position:absolute; left:.75rem; right:.75rem; height:1px; pointer-events:none;
+  background:repeating-linear-gradient(90deg,#b76385 0 4px,transparent 4px 9px);
+}
+.gold-notice::before {top:.8rem}
+.gold-notice::after {bottom:.8rem
+}
+.gold-notice::backdrop { background:#37243f79; }
+.gold-notice form {display:grid; justify-items:center; gap:.9rem; text-align:center;}
+.gold-notice p {font:700 clamp(1.05rem,4.4vw,1.4rem)/1.4 var(--serif);}
+.gold-notice button {min-height:44px; border:1px solid #7d4b66; border-radius:50px; padding:0 1.25rem; background:#64364f; color:#fff2d9;}
+
+.journey-gold.capsule.targeted {
+  outline:2px solid #fff4c4; outline-offset:2px;
+  box-shadow:0 0 0 5px #97654b66,0 0 17px 6px #ffe295cc,0 5px 9px #36243b72;
+}
+
+/* Paper hand for controls only. Keep the chapter-specific drawing and drag cursors. */
+@media (hover:hover) and (pointer:fine) and (min-width:850px) {
+  body[data-edition="pc"] :is(button:enabled,a[href]):not(.tile,.chamber) {
+    cursor:url("paper-hand.svg") 13 4,pointer;
+  }
+}
+
+/* Fan out real photos around a shared lower pivot. */
+.memory-photo.stacked {
+  background:transparent;box-shadow:none;border:none;rotate:0deg;
+}
+.memory-photo.stacked::before { display:none }
+.album-strip {
+  position:relative;isolation:isolate;
+  width:calc(90% - var(--depth)*7%);
+  margin:9% 0 10% 1%;
+  container-type:inline-size;
+}
+.album-strip #memory-image,.album-strip .album-edge {
+  box-sizing:border-box;
+  border:clamp(3px,1.6cqw,8px) solid #fffaf0;
+  border-radius:clamp(5px,3cqw,14px);
+  box-shadow:0 1px 2px #43272438,0 1.4cqw 3cqw #43272430;
+}
+.album-strip #memory-image { position:relative;display:block;rotate:1.5deg }
+.album-strip .album-edge {
+  position:absolute;inset:0;width:100%;height:100%;min-width:0;
+  padding:0;background:#fffaf0;overflow:hidden;cursor:pointer;
+  transform-origin:50% 55%;
+  transform:translateX(calc(var(--step)*10%)) rotate(calc(var(--step)*9deg)) scale(.93);
+}
+.album-strip .album-edge img {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;
+}
+.album-edge:is(:hover,:focus-visible) { filter:brightness(1.08) }
+.album-edge:focus-visible { outline:2px solid #713d59;outline-offset:1px }
+.memory-photo.stacked .album-nav { position:relative }
+
+
+/* Shared reading sizes for the chapter documents. */
+.album-nav { font-size:14px;white-space:nowrap;gap:clamp(4px,2vw,14px) }
+.album-nav button { min-height:44px }
+.memory-copy :is(h2,h3,p),.letter-content h1 { overflow-wrap:anywhere }
+.memory-copy p,.note-paper p { text-wrap:pretty }
+@media (max-width:849px) {
+  .lede,.story-link,.opening-instruction,.draw-prompt p,.blessing p { font-size:14px }
+  .gift-button,.ink-button,.draw-actions button,.next-memory,.memory-next { font-size:15px;min-height:44px }
+  .memory-index,.memory-heading time,.memory-photo figcaption,.letter-signature time { font-size:12px }
+  #memory-text,.note-paper p,.wish-note label,.reward-card #reward-message { font-size:16px;line-height:1.6 }
+  .memory-copy h3 { font-size:15px }
+  .memory-copy #memory-text { color:#563343 }
+  .note-paper input,.wish-note textarea { font-size:16px }
+}
+@media (min-width:850px) {
+  .opening-instruction,.lede,.story-link,.draw-prompt p,.blessing p,.wish-note label { font-size:clamp(16px,1.14vw,22px) }
+  .gift-button,.ink-button,.draw-actions button,.wish-note textarea,.gift-note h2 { font-size:clamp(17px,1.24vw,24px) }
+  .deck-label,.pickup-label,#feedback,.controls-help { font-size:clamp(13px,1vw,18px) }
+}

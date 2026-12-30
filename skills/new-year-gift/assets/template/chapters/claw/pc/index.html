@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#21162c">
+  <title>回忆抓娃娃机 · Gift Moment PC</title>
+  <link rel="stylesheet" href="../styles.css?v=celebration">
+  <link rel="stylesheet" href="layout.css?v=celebration">
+  <script src="../../../bridge.js?v=ready27" data-chapter="claw"></script>
+  <script defer src="../claw.js?v=celebration"></script>
+  <script defer src="../arcade.js?v=ready27"></script>
+  <link rel="stylesheet" href="../../../chapter.css?v=celebration">
+</head>
+<body data-edition="pc">
+  <header class="masthead">
+    <span class="wordmark"><span aria-hidden="true">✳</span> gift moment.</span>
+  </header>
+  <main class="scene">
+    <div class="intro">
+      <h1><span>回忆</span><em>抓娃娃机</em></h1>
+      <p class="lede">有些小事，值得再遇见一次。</p>
+      <div class="collection" aria-label="取回的回忆">
+        <span class="collection-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="count">0 / 3</span><span>段回忆</span>
+      </div>
+    </div>
+    <div class="arcade" data-phase="aim">
+      <div class="ground-shadow" aria-hidden="true"></div>
+      <section class="cabinet" aria-label="回忆抓娃娃机">
+        <div class="crown" aria-hidden="true">
+          <span class="crown-star">✧</span><span class="cabinet-name">Memory <i>Arcade</i></span><span class="crown-star">✧</span>
+        </div>
+        <div class="bezel">
+          <div class="glass">
+            <div id="chamber" class="chamber" tabindex="0" aria-label="奖舱。点击或拖动定位，方向键微调，空格键抓取。">
+              <div class="back-wall" aria-hidden="true"><span>✧</span></div>
+              <div class="inner-side left" aria-hidden="true"></div><div class="inner-side right" aria-hidden="true"></div>
+              <div class="chamber-ceiling" aria-hidden="true"></div>
+              <div class="prize-bed" aria-hidden="true"></div>
+              <div class="drop-slot" aria-hidden="true"><i></i></div>
+              <div class="reticle" aria-hidden="true"><i></i></div>
+              <div class="capsules" aria-hidden="true"></div>
+              <div class="bridge" aria-hidden="true"></div>
+              <div class="arm" aria-hidden="true">
+                <span class="carriage"></span><span class="cable"></span>
+                <canvas class="gripper"></canvas>
+              </div>
+            </div>
+            <div class="reflection" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="machine-controls">
+          <button class="machine-stick" type="button" aria-label="机柜摇杆，拖动或按方向键瞄准"><span class="mini-shaft" aria-hidden="true"></span><i aria-hidden="true"></i></button>
+          <span class="machine-indicator"></span>
+          <span class="machine-drop"></span>
+        </div>
+        <div class="cabinet-base">
+          <div class="cabinet-exit" aria-hidden="true"><i></i></div>
+          <span class="cabinet-vent" aria-hidden="true"></span>
+          <span class="cabinet-emblem" aria-hidden="true">✧</span>
+          <span class="service-seam" aria-hidden="true"></span>
+        </div>
+        <div class="cabinet-plinth" aria-hidden="true"></div>
+      </section>
+    </div>
+    <section class="pc-ball-display" aria-label="取球和回忆盘">
+      <div class="pc-drop-cell">
+        <div class="pc-drop-spot">
+          <button class="reward-ball" id="reward" type="button" aria-label="打开回忆球" hidden>
+            <span class="capsule reward-shell" aria-hidden="true"><span></span></span>
+          </button>
+        </div>
+        <span class="pickup-label">待打开</span>
+      </div>
+      <div class="pickup" id="pickup" role="group" aria-label="已看过的回忆球">
+        <div class="pickup-pocket" id="collection-tray"></div>
+        <span class="pickup-label">回忆盘</span>
+      </div>
+    </section>
+    <section class="control-deck" aria-label="前景操控区">
+      <div class="console-display">
+        <span class="signal" aria-hidden="true"></span>
+        <span id="feedback" role="status">选择一个回忆球</span>
+      </div>
+      <div class="deck-surface">
+        <div class="aim-control">
+          <button class="joystick" id="joystick" type="button" aria-label="摇杆，可用拖动或方向键操控">
+            <span class="stick-pivot" aria-hidden="true"><i class="stick-shaft"></i></span>
+            <span class="stick" aria-hidden="true"></span>
+          </button>
+          <span class="deck-label">摇杆</span>
+        </div>
+        <div class="grab-control">
+          <button class="grab-button" id="grab" type="button"><span>抓取</span></button>
+          <span class="deck-label">下爪</span>
+        </div>
+      </div>
+      <p class="controls-help">点击或拖动玻璃内的目标 · 方向键微调 · 空格抓取</p>
+    </section>
+  </main>
+  <dialog class="memory" id="memory" aria-labelledby="memory-title">
+    <button class="close-memory" type="button" aria-label="关闭回忆">×</button>
+    <figure class="memory-photo"><img id="memory-image" alt=""><figcaption id="memory-caption"></figcaption></figure>
+    <div class="memory-copy">
+      <p class="memory-index" id="memory-index"></p>
+      <h2 id="memory-title"></h2>
+      <p id="memory-text"></p>
+      <button class="next-memory" id="continue" type="button">继续抓取 <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#efd9de">
+  <title>回忆地球 · Gift Moment PC</title>
+  <link rel="stylesheet" href="../styles.css?v=travel-note1">
+  <link rel="stylesheet" href="../component/finale-ticket.css?v=fix5">
+  <link rel="stylesheet" href="layout.css?v=travel1">
+  <script src="../../../bridge.js?v=ready27" data-chapter="globe"></script>
+  <script defer src="../assets/land-map.js?v=fix5"></script>
+  <script defer src="../assets/countries-50m.js?v=fix5"></script>
+  <script defer src="../component/countries.js?v=travel1"></script>
+  <script defer src="../component/map-details.js?v=travel1"></script>
+  <script defer src="../component/sphere.js?v=travel1"></script>
+  <script defer src="../component/finale-ticket.js?v=gift9"></script>
+  <script defer src="../globe.js?v=ready27"></script>
+  <link rel="stylesheet" href="../../../chapter.css?v=fix5">
+</head>
+<body data-edition="pc">
+  <header class="masthead">
+    <span class="wordmark"><span aria-hidden="true">✳</span> gift moment.</span>
+  </header>
+  <main class="scene">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Memory <i>Globe</i></h1>
+      <p class="lede">把一起走过的地方，留在这颗小小的地球上。</p>
+    </section>
+    <div class="exhibit">
+      <div class="globe-viewport" id="globe-viewport" data-mode="globe" role="group" tabindex="-1" aria-label="回忆地球">
+        <div class="plinth" aria-hidden="true"><i></i></div>
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <canvas class="sphere" aria-hidden="true"></canvas>
+        <canvas class="story-map" aria-hidden="true"></canvas>
+        <canvas class="footprints" aria-hidden="true"></canvas>
+        <button class="globe-start" id="globe-start" type="button" aria-label="开启第一段回忆" tabindex="-1" disabled></button>
+      </div>
+      <div class="exhibit-controls">
+        <button class="story-link start-journey" id="story-start" type="button" disabled><span>点击地球，看看我们一起走过的地方</span><span class="start-arrow" aria-hidden="true">↗</span></button>
+        <button class="story-link" id="ticket-again" type="button" hidden>再看机票 <span aria-hidden="true">↗</span></button>
+        <p class="map-attribution" id="map-attribution" hidden><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></p>
+        <p class="render-error" role="status" hidden>地球暂时无法渲染。</p>
+      </div>
+    </div>
+    <p class="visually-hidden" id="announcement" role="status"></p>
+  </main>
+  <dialog class="memory-dialog" id="memory-dialog" aria-labelledby="memory-city">
+    <article class="memory-card" id="memory-card">
+      <figure class="memory-photo">
+        <img id="memory-image" alt="">
+        <figcaption id="memory-photo-note"></figcaption>
+      </figure>
+      <div class="memory-copy">
+        <header class="memory-heading"><h2 id="memory-city"></h2><time id="memory-date"></time></header>
+        <h3 id="memory-title"></h3>
+        <p id="memory-text"></p>
+        <button class="memory-next" id="memory-next" type="button" autofocus><span>下一段回忆</span><span aria-hidden="true">→</span></button>
+      </div>
+    </article>
+  </dialog>
+  <dialog class="travel-note" id="travel-note" aria-labelledby="travel-note-heading" aria-describedby="travel-note-question">
+    <form id="next-destination-form">
+      <div class="note-paper">
+        <span class="note-tape" aria-hidden="true"></span>
+        <h2 id="travel-note-heading" tabindex="-1" autofocus>和你在一起的时间，我们已经走过了<span class="note-distance"><strong id="travel-distance"></strong> 公里</span></h2>
+        <p id="travel-note-question">下一站，你想去哪里呢？</p>
+        <label class="visually-hidden" for="next-destination">想去的下一站</label>
+        <input id="next-destination" name="destination" type="text" maxlength="80" required placeholder="写下想去的地方" autocomplete="off">
+        <button class="memory-next" type="submit"><span>提交</span><span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

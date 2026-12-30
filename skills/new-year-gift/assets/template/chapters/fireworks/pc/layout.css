@@ -1,0 +1,20 @@
+@media (min-width: 840px) {
+  .ritual { --writing-x: 36%; --write-dock-x: 68%; --write-dock-y: 58%; --action-y: 58%; --match-x: 33%; }
+  .writing { top: 45%; transform: translate(-50%, -50%); text-align: left; }
+  .writing h1 { font-size: clamp(2rem, 4vw, 3.68rem); }
+  .vessel { width: clamp(5rem, 8.5vw, 7.5rem); }
+  .match { top: 62%; }
+  .blessing { top: 42%; }
+  .gift-note { top: 72%; }
+}
+
+@media (min-width:850px) {
+  .writing { width:min(39vw,36rem) }
+  .writing :is(input,textarea) { font-size:clamp(1rem,1.35vw,1.75rem) }
+  .vessel { width:min(10vw,16svh,9rem) }
+  .blessing { width:90vw }
+  .blessing h2 { font-size:clamp(2.5rem,3.7vw,5rem);text-wrap:balance }
+  .gift-note { width:min(88vw,36rem) }
+  .gift-note br { display:none }
+  .gift-note h2 { text-wrap:balance }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gift Moment · 新年礼物"
+  short_description: "用照片、音乐和一封信，做一份七章互动的 2027 新年礼物"
+  default_prompt: "请用 $new-year-gift 帮我做一份新年礼物，先让我看示例，再一起替换照片和故事。"

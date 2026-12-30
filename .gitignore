@@ -1,0 +1,12 @@
+**/gift.json
+**/media/
+**/site-*/
+*.zip
+.env*
+node_modules/
+.DS_Store
+Thumbs.db
+*.mp3
+*.mp4
+*.pem
+*.key

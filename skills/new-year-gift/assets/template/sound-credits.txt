@@ -1,0 +1,16 @@
+Gift Moment — Sound Effects / Voxyz_ai sound-pass workflow adapted by Barty-Bart
+https://github.com/Barty-Bart/motion-graphics/tree/main/skills/sound-effects
+"Whoosh" by qubodup (https://freesound.org/people/qubodup/sounds/60013/), CC0
+"Classic Click" by adh.dreaming (https://freesound.org/people/adh.dreaming/sounds/671105/), CC0
+"POP SFX Neutral" by ethernel0 (https://freesound.org/people/ethernel0/sounds/776016/), CC0
+"Cinematic Riser #3 subtle" by BeaconStudio (https://freesound.org/people/BeaconStudio/sounds/859482/), CC0
+"soft_impact3" by peoplearehappy (https://freesound.org/people/peoplearehappy/sounds/841274/), CC0
+"Click / Tick" by Squirrel_404 (https://freesound.org/people/Squirrel_404/sounds/683048/), CC0
+R9 additional samples via Barty-Bart/motion-graphics
+transition/kenney-interface-scroll-001.ogg — Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/interface-sounds
+glitch/fs-339521-vhs-rewind-forward-and-eject.ogg — lucaslima via Freesound (CC0; credit optional) https://freesound.org/people/lucaslima/sounds/339521/
+typing/fs-511418-data-reveal-sound.ogg — Sky_Motion via Freesound (CC0; credit optional) https://freesound.org/people/Sky_Motion/sounds/511418/
+pop/fs-258269-mouth-pop.ogg — jcallison via Freesound (CC0; credit optional) https://freesound.org/people/jcallison/sounds/258269/
+pop/kenney-interface-drop-001.ogg — Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/interface-sounds
+click/kenney-interface-click-001.ogg — Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/interface-sounds
+impact/kenney-sci-lowfrequency-explosion-000.ogg — Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/sci-fi-sounds

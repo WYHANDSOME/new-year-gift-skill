@@ -1,0 +1,24 @@
+.opening-layout { max-width: 25rem; }
+.paper-card { max-width: 25rem; }
+.cake-sticker { left: 7%; bottom: 8%; width: 28%; }
+
+@media (min-width: 520px) {
+  .masthead { max-width: 25rem; }
+  .opening-copy h1 { font-size: 3.5rem; }
+  .card-title em { font-size: 3.25rem; }
+  .cutout-word { font-size: 1.85rem; }
+  #age { font-size: 5.75rem; }
+  #age.compact { font-size: 4.55rem; }
+}
+
+
+.opening-address,.card-address { font-size:11px;letter-spacing:.045em }
+.card-address { flex-wrap:wrap;row-gap:.3rem }
+.polaroid figcaption { font-size:10px }
+@media (max-height:690px) {
+  .opening { padding-block:3.8rem .8rem }
+  .opening-layout { gap:.8rem }
+  .rig { width:min(100%,39svh) }
+  .opening-copy h1 { font-size:min(13vw,8svh) }
+  .invitation { padding-block:3.8rem .75rem }
+}

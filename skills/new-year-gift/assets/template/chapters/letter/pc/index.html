@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#392733">
+  <title>给你的信 · Gift Moment</title>
+  <link rel="stylesheet" href="../letter.css?v=fix5">
+  <link rel="stylesheet" href="layout.css?v=fix5">
+  <script src="../../../bridge.js?v=fix5" data-chapter="letter"></script>
+  <script defer src="../heart-gesture.js?v=fix5"></script>
+  <script defer src="../reveal.js?v=fix5"></script>
+  <link rel="stylesheet" href="../../../chapter.css?v=fix5">
+</head>
+<body data-edition="pc" data-state="waiting">
+  <header class="masthead">
+    <span class="brand"><span aria-hidden="true">✳</span> gift moment.</span>
+  </header>
+
+  <main class="experience">
+    <img id="settled-paint" class="ambient-paint" alt="" draggable="false">
+    <article class="letter" id="letter" aria-labelledby="salutation" aria-hidden="true" inert>
+      <svg class="paper-defs" width="0" height="0" aria-hidden="true">
+        <defs><clipPath id="paper-silhouette" clipPathUnits="objectBoundingBox"><polygon id="paper-contour"/></clipPath></defs>
+      </svg>
+      <div class="paper-surface" aria-hidden="true"></div>
+      <i class="foil-star star-top" aria-hidden="true"></i>
+      <i class="foil-star star-bottom" aria-hidden="true"></i>
+      <svg class="paperclip" viewBox="0 0 34 90" aria-hidden="true">
+        <defs>
+          <linearGradient id="wire" x1="0" x2="1" y1="0" y2=".1" gradientUnits="objectBoundingBox">
+            <stop stop-color="#6c5444"/><stop offset=".28" stop-color="#f7eacb"/>
+            <stop offset=".56" stop-color="#b29c7d"/><stop offset=".82" stop-color="#ebe2cc"/>
+            <stop offset="1" stop-color="#8d7762"/>
+          </linearGradient>
+          <path id="wire-shape" d="M24 20V69c0 7-4 11-10 11S4 76 4 69V15C4 7 8 3 16 3s13 5 13 12v46c0 4-2 7-6 7"/>
+        </defs>
+        <use href="#wire-shape" fill="none" stroke="#655142" stroke-width="3.8" stroke-linecap="round"/>
+        <use href="#wire-shape" fill="none" stroke="url(#wire)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div class="letter-content">
+        <div class="letter-page" id="letter-page">
+          <h1 id="salutation" tabindex="-1"></h1>
+          <div class="letter-rule" aria-hidden="true"></div>
+          <div id="paragraphs" class="paragraphs"></div>
+          <footer class="letter-signature">
+            <p id="signature"></p>
+            <time id="letter-date" hidden></time>
+          </footer>
+        </div>
+      </div>
+    </article>
+
+    <canvas id="ink-cover" aria-hidden="true"></canvas>
+    <canvas id="heart-glow" aria-hidden="true"></canvas>
+    <div id="drawing-surface" class="drawing-surface" aria-hidden="true" hidden></div>
+
+    <section id="draw-ui" class="draw-ui" aria-labelledby="draw-title" hidden>
+      <div class="draw-prompt">
+        <h1 id="draw-title" tabindex="-1">亲手画一颗爱心吧。</h1>
+        <p id="draw-instructions">沿着轮廓一笔画完，回到起点附近。</p>
+      </div>
+      <div class="draw-actions">
+        <button type="button" id="clear-heart" hidden>清除重画</button>
+        <button type="button" id="assist">使用辅助揭开</button>
+      </div>
+    </section>
+
+    <p class="sr-only" id="status" role="status"></p>
+    <noscript><p class="noscript">请启用 JavaScript 体验手绘揭信。</p></noscript>
+  </main>
+</body>
+</html>

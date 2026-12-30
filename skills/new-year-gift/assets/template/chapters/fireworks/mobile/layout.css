@@ -1,0 +1,15 @@
+@media (max-width: 355px), (max-height: 660px) {
+  .ritual { --write-dock-y: 78%; }
+  .writing { top: 4%; }
+  .wish-note { padding-block: .82rem; }
+  .wish-note textarea { min-height: 4.45rem; }
+}
+
+
+@media(max-height:639px){
+  .ritual { min-height:100svh }
+  .writing { top:10% }
+  .writing h1 { margin-block:.35rem;font-size:1.6rem }
+  .wish-note textarea { min-height:3rem;height:3.8rem }
+  .vessel { width:min(19vw,11svh) }
+}
