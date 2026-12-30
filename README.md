@@ -1,20 +1,22 @@
-# Gift Moment · 给她做了个新年网站
+# Gift Moment · 2027 互动新年礼物
+
+用 AI 将照片、音乐和文字制作成一份可以亲手打开的新年礼物。支持本地预览和静态网站导出，无需数据库。
 
 [下载 Skill](https://github.com/WYHANDSOME/new-year-gift-skill/releases/latest/download/new-year-gift.zip)　/　[English](README_EN.md)　/　[下载源码](https://github.com/WYHANDSOME/new-year-gift-skill/archive/refs/heads/main.zip)　/　[照片与文案指南](skills/new-year-gift/references/fields.md)
 
-![点一下唱片，开始这份礼物](docs/record1366.png)
+![点一下唱片，开始这份礼物](docs/record1366.png?v=2027)
 
-**零点到了，2027 从钟面上落下来。** 接着，抓一颗球找回一段小事，转动地球看看走过的路。最后那封信，得由收礼的人亲手画一颗心才能打开。
+## 七个互动章节
 
-| 01 · 点唱片 | 02 · 等零点 | 03 · 抓回忆 |
-| --- | --- | --- |
-| ![随身听](docs/record390.png) | ![新年贺卡](docs/card390.png) | ![回忆娃娃机](docs/claw390.png) |
-| 放一首你们的歌 | 选一张最喜欢的照片 | 每个球里放一个故事 |
-
-**04 回忆地球**　按旅行顺序翻照片，收下一张写着下一站的机票。<br>
-**05 刮刮乐**　藏三份可以真的兑现的小惊喜。<br>
-**06 许愿烟花**　把写下的愿望送上夜空。<br>
-**07 一封信**　把想当面说又有点害羞的话，放在爱心下面。
+| 章节 | 互动体验 |
+| --- | --- |
+| 01 · 音乐播放器 | 轻触唱片，用一首歌开启礼物。 |
+| 02 · 新年贺卡 | 时钟转到零点，2027 落在照片旁。 |
+| 03 · 回忆娃娃机 | 操作抓爪，每颗球里都藏着一段回忆。 |
+| 04 · 旅行地球 | 转动地球，翻看沿途的照片，收取一张写着下一站的机票。 |
+| 05 · 刮刮乐 | 刮开三张卡片，揭晓三份可以兑现的惊喜。 |
+| 06 · 许愿烟花 | 写下新年愿望，看它随烟花升空、绽放。 |
+| 07 · 一封信 | 亲手画出爱心，揭开最后一封信。 |
 
 ## 用 AI 制作
 
@@ -41,8 +43,6 @@ node scripts/gift.mjs package ../../../my-gift
 ```
 
 导入会输出新的相对路径。将对应路径填入 `opening.photo` 和 `opening.bgm` 后再校验和打包。照片转换需要 FFmpeg，最长边 1920px，导出 WebP。MP3 原样复制。Windows 使用系统 tar，macOS 和 Linux 打包需要 zip。只需静态文件夹时用 build 替代 package。
-
-![2027 零点贺卡](docs/card1366.png)
 
 ## 送出之前
 

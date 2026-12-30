@@ -2,7 +2,7 @@
 
 A seven-chapter interactive gift in Chinese. Start a record, watch the clock strike midnight, catch memories in a claw machine, explore a globe, scratch three rewards, launch a wish and trace a heart to open a letter.
 
-![The claw machine](docs/claw1366.png)
+![Gift Moment](docs/record1366.png?v=2027)
 
 Use Node.js 20+. Open the repository with a coding assistant and ask it to follow [SKILL.md](skills/new-year-gift/SKILL.md), or try the sample locally.
 
